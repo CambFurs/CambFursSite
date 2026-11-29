@@ -2,13 +2,6 @@ import {twitter,  bluesky, mastadon, barq} from "../assets"
 import {  snipsel, toob, placeholder, sky, daisy, socks, edison, felder, harlequeen, bunjie, happybara } from "../assets/staff";
 export const staff = [
     {
-        id: "snipsel",
-        img: snipsel,
-        name: "Snipsel",
-        title: "Boss Ott",
-        type: "admin"
-    },
-    {
         id: "sky",
         img: sky,
         name: "Sky",
@@ -52,15 +45,15 @@ export const staff = [
         title:"Chill Capy",
         type: "admin"
     },
+    {
+        id:"Edison",
+        img:edison,
+        name:"Edison",
+        title:"Fops",
+        type: "admin"
+    },
 ]
 export const staffPets = [
-    {
-        id: "toob",
-        img: toob,
-        name: "Toob",
-        title: "Some Otts",
-        type: "pet"
-    },
     {
         id: "daisy",
         img: daisy,
